@@ -33,7 +33,9 @@ education:
 # Profile
 profile: |
   <strong>Hi!</strong> <br />
-  I am Tiago Azevedo, a research associate at the <a class="career-link" target="_blank" href="https://www.cst.cam.ac.uk/">Department of Computer Science and Technology, at the University of Cambridge</a>, under the Sustaining Innovation Postdocs (<a class="career-link" target="_blank" href="https://astx.com/research-development/sustaining-innovation/">SIPD</a>) programme funded by Astex Pharmaceuticals. In this same department, I completed a PhD degree in computer science under the supervision of <a target="_blank"  class="career-link"  href="http://www.cl.cam.ac.uk/~pl219/">Prof. Pietro Lio'</a>, where I explored applications of machine learning in neuroscientific and genetic scenarios with a focus on graph representation learning. I was previously a research scientist at <a target="_blank"  class="career-link"  href="https://www.arm.com">Arm</a>, where I worked with efficient probabilistic ML modelling and graph neural networks.<br /><br />
+  I am Tiago Azevedo, a research associate at the <a class="career-link" target="_blank" href="https://www.cst.cam.ac.uk/">Department of Computer Science and Technology, at the University of Cambridge</a>, under the Sustaining Innovation Postdocs (<a class="career-link" target="_blank" href="https://astx.com/research-development/sustaining-innovation/">SIPD</a>) programme funded by Astex Pharmaceuticals. I am also an affiliated lecturer in the same department, and a research fellow at <a class="career-link" target="_blank" href="https://www.hughes.cam.ac.uk/">Hughes Hall, Cambridge</a>.<br /><br />
+  
+  I completed a PhD degree in computer science under the supervision of <a target="_blank"  class="career-link"  href="http://www.cl.cam.ac.uk/~pl219/">Prof. Pietro Lio'</a> at the <a class="career-link" target="_blank" href="https://www.cam.ac.uk/">University of Cambridge</a>, where I explored applications of machine learning in neuroscientific and genetic scenarios with a focus on graph representation learning. I was previously a research scientist at <a target="_blank"  class="career-link"  href="https://www.arm.com">Arm</a>, where I worked with efficient probabilistic ML modelling and graph neural networks.<br /><br />
 
   I broadly like to research applications of artificial intelligence in the real world, with a particular interest in the medical and biological domains. I leave some details about me in this website, but please feel free to contact me for a more detailed CV.<br /><br />
 
@@ -116,6 +118,11 @@ publications:
     conference: Frontiers in Genetics 2021
 
 projects:
+  - title: Invited DEI Talk
+    link: https://dei.fe.up.pt/pt/blog/2026/10/06/dei-talks-graph-based-approaches-to-biological-systems-applications-in-neuroimaging-and-molecular-networks-por-tiago-azevedo/
+    details: |
+      At the <a class="career-link" target="_blank" href="https://sigarra.up.pt/feup/">Faculty of Engineering, University of Porto</a>, talking about <i>"Graph-Based Approaches to Biological Systems: Applications in Neuroimaging and Molecular Networks"</i>. 7 Oct 2026
+      
   - title: Invited lecturer
     details: |
       At the <a target="_blank" href="https://ai.aims.ac.za/" class="project-link">AI for Science Masters @ AIMS South Africa<label><i class="fa fa-external-link"></i></label></a>, teaching <i>AI for Biomedicine</i>. 2-20 Mar 2026
